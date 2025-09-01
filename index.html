@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!--=============== UNICONS ===============-->
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css" />
+
+  <!--=============== CSS ===============-->
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+
+  <title>Ilao,Kenji C. - Portfolio</title>
+</head>
+
+<body>
+  <!--=============== HEADER ===============-->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav__logo">K<span>en</span>ji</a>
+
+      <div class="nav__menu" id="nav-menu">
+        <ul class="nav__list">
+          <li><a href="#home" class="nav__link active-link">Home</a></li>
+
+          <li><a href="#about" class="nav__link">About</a></li>
+
+          <li><a href="#tools" class="nav__link">Tools</a></li>
+
+          <li><a href="#services" class="nav__link">Services</a></li>
+
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <div class="nav__close" id="nav-close">
+          <i class="ui uil-times"></i>
+        </div>
+      </div>
+
+      <div class="nav__socials">
+        <a href="https://www.facebook.com/dalursss" target="_blank" class="nav__social-link">
+          <i class="uil uil-facebook-f"></i>
+        </a>
+
+        <a href="https://www.upwork.com/freelancers/~01c7d9198b38d4e337?mp_source=share" target="_blank" class="nav__social-link">
+         <i class="uil uil-briefcase"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/kenji-ilao-359756381/" target="_blank" class="nav__social-link">
+          <i class="uil uil-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/ijnekoali/" target="_blank" class="nav__social-link">
+          <i class="uil uil-instagram"></i>
+        </a>
+      </div>
+
+      <div class="nav__btns">
+        <a href="assets/ILAO_KENJI_RESUME.pdf" class="nav__link-btn btn">Download Resume</a>
+
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="uil uil-bars"></i>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!--=============== MAIN ===============-->
+  <main class="main">
+    <!--=============== HOME ===============-->
+    <section class="home" id="home" data-aos="fade-right" data-aos-duration="2500">
+      <div class="home__container container grid">
+        <div class="home__content">
+          <span class="home__subtitle">Welcome To My World</span>
+          <h1 class="home__title">
+            Hi, I'm Kenji Ilao <span>Bookkeeping </span> & Virtual Assistant Services.
+          </h1>
+        </div>
+        <!--=============== COLORING APP ===============-->
+    <div class="bookkeeping-container" data-aos="fade-up" data-aos-duration="2500">
+  <h3>Bookkeeping Tools</h3>
+
+  <!-- Icon + Balance side by side -->
+  <div class="icon-result">
+    <!-- Icon -->
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="80" height="80">
+      <g fill="none" stroke="#000" stroke-width="2">
+        <rect x="8" y="8" width="48" height="48" rx="4" ry="4" fill="#f5f5f5" />
+        <line x1="16" y1="20" x2="48" y2="20" />
+        <line x1="16" y1="28" x2="48" y2="28" />
+        <line x1="16" y1="36" x2="48" y2="36" />
+        <line x1="16" y1="44" x2="48" y2="44" />
+      </g>
+    </svg>
+
+    <!-- Balance result beside icon -->
+    <p id="result">Balance: ₱0.00</p>
+  </div>
+
+  <div class="options">
+    <div class="finance-options">
+      <label for="income">Income:</label>
+      <input type="number" id="income" placeholder="Enter income" />
+    </div>
+
+    <div class="finance-options">
+      <label for="expenses">Expenses:</label>
+      <input type="number" id="expenses" placeholder="Enter expenses" />
+    </div>
+
+    <div class="finance-options">
+      <button onclick="calculateBalance()">Calculate Balance</button>
+    </div>
+  </div>
+</div>
+
+<style>
+  .icon-result {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* space between icon and balance */
+    margin-bottom: 15px;
+  }
+
+  #result {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #00cc66; /* green for balance */
+  }
+
+  button {
+    background: #00cc66;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  button:hover {
+    background: #00994d;
+  }
+</style>
+
+        <!-- Script -->
+        <script src="assets/js/script.js"></script>
+
+        <!-- <img src="assets/img/home.jpg" alt="" class="home__img" /> -->
+      </div>
+    </section>
+
+    <!--=============== ABOUT ===============-->
+    <section class="about section" id="about">
+      <div class="about__container container grid">
+        <img src="assets/img/about.jpg" alt="" class="about__img" />
+
+        <div class="about__content" data-aos="fade-left" data-aos-duration="1000">
+          <h2 class=" section__title">About Me</h2>
+
+          <p class="about__description">
+            Helloooo! 👋 I’m a Computer Engineering graduate from the Polytechnic University of the Philippines, now passionate about pursuing a career in bookkeeping and virtual assistance. With a strong foundation in problem-solving, organization, and attention to detail, I’m excited to apply my skills to help businesses manage their finances and stay organized. Let’s work together to keep your books accurate and your operations running smoothly! 📊✨
+          </p>
+
+          <div class="tabs__btns">
+            <span class="tabs__btn tab__active" data-target="#skills"> <i class="uil uil-keyboard"></i> Technical
+              Skills</span>
+            <span class="tabs__btn" data-target="#award"><i class="uil uil-award"></i> Certificate </span>
+            <span class="tabs__btn" data-target="#experience"><i class="uil uil-head-side"></i> Experience</span>
+            <span class="tabs__btn" data-target="#education"><i class="uil uil-university"></i> Education</span>
+          </div>
+
+          <div class="tabs__content">
+            <div class="tabs__item tab__active" data-content id="skills">
+              <div class="tabs__data grid">
+             <p class="tabs__description">
+                <span>Proficient in:</span>
+                <br> - Bookkeeping Tools (QuickBooks, Excel): Recording transactions, managing ledgers, and preparing financial reports.
+                <br> - Google Workspace (Docs, Sheets, Drive, Calendar): Document creation, data tracking, collaboration, and scheduling.
+                <br> - Microsoft Office Suite (Word, Excel, PowerPoint): Creating spreadsheets, reports, and presentations.
+                <br> - Communication Tools (Slack, Zoom, MS Teams, Google Meet): Supporting team collaboration and client communication.
+              </p>
+
+              <p class="tabs__description">
+                <span>Familiar with:</span>
+                <br> - Basic Graphic Tools (Canva): Designing simple visuals for reports and presentations.
+                <br> - Data Entry & File Management: Organizing, maintaining, and updating digital records accurately.
+                <br> - Email & Calendar Management: Inbox organization, scheduling, and reminders.
+              </p>
+
+              </div>
+            </div>
+
+            <div class="tabs__item" data-content id="award">
+              <div class="tabs__data grid">
+                <p class="tabs__description">
+                  <span>Career Service Professional Eligibility (CSPE)</span>
+                  <span></br> Civil Service Commission (CSC)</span>
+                  <span>2025</span>
+                </p>
+
+                <p class="tabs__description">
+                  <span>QuickBooks Online Accountant Certification</span>
+                  <span>2025</span>
+                </p>
+
+                <p class="tabs__description">
+                  <span>Ongoing upskilling in Bookkeeping and Virtual Assistance </span>
+    
+                </p>
+              </div>
+            </div>
+
+            <div class="tabs__item" data-content id="experience">
+              <div class="tabs__data grid">
+              <p class="tabs__description">
+                <span>Technical and Administrative Support - Jae Hub, Quezon City PH</span>
+                <span>August 2023</span>
+                <br> • Provided customer support by addressing inquiries, assisting in product improvement through feedback analysis, and supporting community outreach activities.
+              </p>
+
+              <p class="tabs__description">
+                <span>Technical and Administrative Support - Unified Internship Program Incorporated, Quezon City PH</span>
+                <span>July 2024</span>
+                <br> • Collaborated with team members on projects while applying technical knowledge in various software tools, enhancing proficiency and adaptability in real-world tasks.
+              </p>
+
+              <p class="tabs__description">
+                <span>Bookkeeper - Local Retail Store, Philippines</span>
+                <span>January 2025</span>
+                <br> • Recorded daily financial transactions and maintained accurate records.
+              </p>
+              </div>
+            </div>
+
+            <div class="tabs__item" data-content id="education">
+              <div class="tabs__data grid">
+                <p class="tabs__description">
+                  <span>Polytechnic University of the Philippines</span>
+                  <span></br>Sta. Mesa, Manila, Philippines</span>
+                  <span></br>Bachelor of Science in Computer Engineering</span>
+                  <span></br>2025</span>
+                  <span>Built a strong foundation in analytical thinking, problem-solving, and data management, with proficiency in technical 
+                  tools and software applications. </span>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!--=============== PORTFOLIO ===============-->
+   <section class="portfolio section" id="tools">
+  <h2 class="section__title" data-aos="fade-up" data-aos-duration="1000">
+    Tools & Systems for Bookkeeping
+  </h2>
+  <p class="section__description">
+    "Efficiency is doing better what is already being done."  
+    </br> <i>- Peter Drucker</i>
+  </p>
+
+  <div class="portfolio__container container grid logos-grid">
+
+    <!-- QuickBooks -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="1000">
+      <img src="assets/img/quickbooks.png" alt="QuickBooks" class="portfolio__logo">
+    </div>
+
+    <!-- Xero -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="1200">
+      <img src="assets/img/msteams.png" alt="Msteams" class="portfolio__logo">
+    </div>
+
+    <!-- FreshBooks -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="1400">
+      <img src="assets/img/excel.png" alt="excel" class="portfolio__logo">
+    </div>
+
+    <!-- Paychex -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="1600">
+      <img src="assets/img/drive.png" alt="drive" class="portfolio__logo">
+    </div>
+
+    <!-- Gusto -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="1800">
+      <img src="assets/img/gmail.png" alt="gmail" class="portfolio__logo">
+    </div>
+
+    <!-- ADP -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="2000">
+      <img src="assets/img/zoom.png" alt="zoom" class="portfolio__logo">
+    </div>
+
+    <!-- Zoho Books -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="2200">
+      <img src="assets/img/gcalendar.png" alt="gcalendar" class="portfolio__logo">
+    </div>
+
+    <!-- Bill.com -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="2400">
+      <img src="assets/img/gsheets.png" alt="gsheets" class="portfolio__logo">
+    </div>
+
+    <!-- Receipt Bank -->
+    <div class="portfolio__item" data-aos="fade-up" data-aos-duration="2600">
+      <img src="assets/img/slack.png" alt="slack" class="portfolio__logo">
+    </div>
+</section>
+
+    <!--=============== SERVICES ===============-->
+    <section class="services section" id="services" data-aos="fade-up" data-aos-duration="1000">
+      <h2 class="section__title">Services I can offer</h2>
+      <p class="section__description">
+       “Making good judgments when one has complete data, facts, and knowledge is not leadership — it's bookkeeping.”
+        — Dee Hock
+      </p>
+
+              <div class="services__container container grid">
+
+          <div class="services__item" data-aos="fade-up" data-aos-duration="2000">
+            <i class="uil uil-calculator services__icon"></i>
+            <h3 class="services__title">Bookkeeping & Financial Records</h3>
+            <p class="services__description">
+              - Recording daily financial transactions <br>
+              - Managing Accounts Payable & Receivable <br>
+              - Categorizing Expenses & Income <br>
+              - Preparing Basic Financial Statements
+            </p>
+          </div>
+
+          <div class="services__item" data-aos="fade-up" data-aos-duration="2000">
+            <i class="uil uil-clipboard-notes services__icon"></i>
+            <h3 class="services__title">Virtual Assistance & Admin Support</h3>
+            <p class="services__description">
+              - Email & Calendar Management <br>
+              - File & Data Organization <br>
+              - Communication Tools (Slack, Zoom, MS Teams) <br>
+              - Time Management & Multitasking
+            </p>
+          </div>
+
+          <div class="services__item" data-aos="fade-up" data-aos-duration="2500">
+            <i class="uil uil-university services__icon"></i>
+            <h3 class="services__title">Payroll & Account Reconciliation</h3>
+            <p class="services__description">
+              - Processing Payroll <br>
+              - Reconciling Bank & Credit Card Accounts <br>
+              - Ensuring Accurate Records
+            </p>
+          </div>
+
+          <div class="services__item" data-aos="fade-up" data-aos-duration="2600">
+            <i class="uil uil-presentation-edit services__icon"></i>
+            <h3 class="services__title">Reports & Documentation</h3>
+            <p class="services__description">
+              - Preparing Financial Reports <br>
+              - Creating Professional Spreadsheets (Excel/Google Sheets) <br>
+              - Document Preparation (Word, PDF, Canva)
+            </p>
+          </div>
+
+</div>
+
+    <!--=============== CONTACT ===============-->
+    <section class="contact section" id="contact" data-aos="fade-right" data-aos-duration="2000">
+      <div class="contact__container container grid">
+        <div class="contact__content">
+          <h2 class="section__title"> Hire Me</h2>
+
+
+          <p class="contact__description">
+            I am available for internship. You can view my resume
+            <u><a href="assets/ILAO_KENJI_RESUME.pdf">here.</a></u>
+            Connect with me via phone:
+            <a href="tel:09612086390">0961-208-6390</a> or email:
+            <a href="mailto:kenjiilaova@gmail.com">kenjiilaova@gmail.com</a>
+          </p>
+
+          <form class="contact__form" id="contact-form">
+            <div class="contact__form-input">
+              <input type="text" name="name" placeholder="Your Name *" class="contact__input" id="contact-name" />
+            </div>
+
+            <div class="contact__form-input">
+              <input type="email" name="email" placeholder="Your e-mail" class="contact__input" id="contact-email" />
+            </div>
+
+            <div class="contact__form-input">
+              <input type="text" name="subject" placeholder="Write a Subject" class="contact__input"
+                id="contact-subject" />
+            </div>
+
+            <div class="contact__form-input">
+              <textarea name="message" id="contact-message" class="contact__input textarea"
+                placeholder="Your Message"></textarea>
+            </div>
+
+            <input type="submit" value="Submit" class="btn" />
+
+            <p class="error__message" id="error-message"></p>
+          </form>
+        </div>
+
+        <img src="assets/img/contact.jpg" alt="" class="contact__img" />
+      </div>
+    </section>
+  </main>
+
+  <!--=============== FOOTER ===============-->
+  <footer class="footer">
+    <div class="footer__container container grid">
+      <a href="index.html" class="footer__logo">K<span>en</span>ji</a>
+
+      <div class="footer__socials">
+        <a href="https://www.facebook.com/dalursss" target="_blank" class="footer__social-link">
+          <i class="uil uil-facebook-f"></i>
+        </a>
+
+        <a href="https://www.upwork.com/freelancers/~01c7d9198b38d4e337?mp_source=share" target="_blank" class="footer__social-link">
+           <i class="uil uil-briefcase"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/kenji-ilao-359756381/" target="_blank" class="footer__social-link">
+          <i class="uil uil-linkedin"></i>
+        </a>
+
+        <a href="https://www.instagram.com/ijnekoali/" target="_blank" class="footer__social-link">
+          <i class="uil uil-instagram"></i>
+        </a>
+      </div>
+
+      <p class="footer__copyright">&copy; 2025. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!--=============== SCROLL UP ===============-->
+  <a href="#" class="scrollup" id="scroll-up">
+    <i class="uil uil-angle-up scrollup__icon"></i>
+  </a>
+
+  <!--=============== EMAIL JS ===============-->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+  <!--=============== MAIN JS ===============-->
+  <script src="assets/js/main.js"></script>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>
